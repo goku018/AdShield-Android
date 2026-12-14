@@ -1,3 +1,4 @@
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -17,5 +18,5 @@ android {
 }
 
 dependencies {
-    implementation("org.mozilla.geckoview:geckoview:164.0.20261214095740")
+    implementation("org.mozilla.geckoview:geckoview:162.0.20261204170453")
 }
