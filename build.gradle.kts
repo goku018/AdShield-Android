@@ -1,18 +1,5 @@
+
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-android {
-    namespace = "com.adshield.browser"
-    compileSdk = 35
-    defaultConfig {
-        applicationId = "com.adshield.browser"
-        minSdk = 28
-        targetSdk = 35
-        versionCode = 2
-        versionName = "0.2.0"
-    }
-}
-dependencies {
-    implementation("org.mozilla.geckoview:geckoview:164.0.20261214095740")
+    id("com.android.application") version "8.6.1" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }
